@@ -10,8 +10,8 @@ export function Arrow({ diagonal = false }: { diagonal?: boolean }) {
     </svg>;
 }
 
-export function Brand() {
-    return <a className="brand" href="#top" aria-label="Южный бриз, на главную">
+export function Brand({ homeHref = '#top' }: { homeHref?: string }) {
+    return <a className="brand" href={homeHref} aria-label="Южный бриз, на главную">
         <Emblem /><span>Южный<br/>бриз</span>
     </a>;
 }

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { Arrow, Brand, Emblem } from '@/components/Brand';
 import { Film, Gallery, Motion, ShoreGallery } from '@/components/Experience';
 import Request from '@/components/Request';
@@ -15,7 +16,7 @@ export default function Home() {
         <header className="header wrap" id="top">
             <Brand />
             <nav className="main-nav" aria-label="Разделы сайта">
-                <a href="#project">О проекте</a><a href="#gallery">Галерея</a><a href="#location">Расположение</a>
+                <a href="#project">О проекте</a><a href="#gallery">Галерея</a><a href="#location">Расположение</a><Link href="/guide">Гид покупателя</Link>
             </nav>
             <a className="button header-cta" href="#callback">Заказать звонок <Arrow diagonal /></a>
         </header>
@@ -163,7 +164,7 @@ export default function Home() {
         <footer className="footer wrap">
             <Brand />
             <p>Курпаты, Алупкинское шоссе.<br/>Визуализации комплекса · UNK.<br/>Архивные фотографии · Wikimedia Commons.</p>
-            <div><a href={projectSource} target="_blank" rel="noreferrer">Архитектура UNK <Arrow diagonal /></a><a href={asset('/privacy/')}>Обработка данных</a></div>
+            <div><Link href="/guide">Гид покупателя</Link><a href={projectSource} target="_blank" rel="noreferrer">Архитектура UNK <Arrow diagonal /></a><a href={asset('/privacy/')}>Обработка данных</a></div>
         </footer>
     </>;
 }
