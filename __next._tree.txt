@@ -6,4 +6,4 @@
 :HL["/YuzhnyyBriz/mark.svg","image"]
 :HL["/YuzhnyyBriz/assets/images/coast.webp","image",{"imageSrcSet":"/YuzhnyyBriz/assets/images/coast-small.webp 980w, /YuzhnyyBriz/assets/images/coast.webp 1920w","imageSizes":"(max-width: 720px) 100vw, 94vw","fetchPriority":"high"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"2Fl4DBIR2wL2qp8JEZeby","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"crmLfaI81nOOLzRCqKi8W","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
