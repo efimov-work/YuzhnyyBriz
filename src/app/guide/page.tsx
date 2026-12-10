@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Main } from '@/components/SiteLayout';
 import { Arrow } from '@/components/Brand';
 import { asset } from '@/lib/asset';
 import { articlePath, groups } from '@/lib/guide';
@@ -11,7 +12,7 @@ const description = 'Документы, строительство и план�
 export const metadata = guideMetadata('/guide', title, description);
 
 export default function Guide() {
-    return <main id="content" className="wrap">
+    return <Main className="wrap">
         <div className={styles.intro}>
             <Link className="text-link" href="/">Главная <Arrow diagonal /></Link>
             <h1>{title}</h1>
@@ -35,5 +36,5 @@ export default function Guide() {
                 </li>)}
             </ul>
         </section>)}
-    </main>;
+    </Main>;
 }

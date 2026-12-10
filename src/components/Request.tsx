@@ -1,14 +1,23 @@
 'use client';
 
-import { useState } from 'react';
+import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
+import { useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
 import { asset } from '@/lib/asset';
+import { requestTopics } from '@/lib/routes';
 import { Arrow } from './Brand';
 
 const enabled = process.env.NEXT_PUBLIC_LEADS_ENABLED === '1';
 const endpoint = process.env.NEXT_PUBLIC_LEAD_ENDPOINT || asset('/api/lead');
 
 export default function Request() {
+    const params = useSearchParams();
+    const key = params.get('topic') || 'apartments';
+    const selectedTopic = Object.hasOwn(requestTopics, key) ? requestTopics[key as keyof typeof requestTopics] : requestTopics.apartments;
+    const [topic, setTopic] = useState<string>(selectedTopic);
+    useEffect(() => { setTopic(selectedTopic); }, [selectedTopic]);
+
     const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'demo' | 'error'>('idle');
     const [message, setMessage] = useState('');
 
@@ -21,7 +30,8 @@ export default function Request() {
         const name = String(values.get('name') || '').trim();
         if (!name || !/^\+?[\d\s().-]{10,25}$/.test(phone) || !/^\d{10,15}$/.test(phone.replace(/\D/g, ''))) {
             setState('error');
-            setMessage('Укажите имя и телефон с от 10 до 15 цифрами.');
+            setMessage('Укажите имя и телефон из 10–15 цифр.');
+            form.querySelector<HTMLInputElement>(name ? 'input[name="phone"]' : 'input[name="name"]')?.focus();
             return;
         }
         if (!enabled) {
@@ -48,6 +58,7 @@ export default function Request() {
             setState('sent');
             setMessage('Заявка принята. С вами свяжутся по указанному номеру.');
             form.reset();
+            setTopic(selectedTopic);
         } catch {
             setState('error');
             setMessage('Заявка не отправилась. Попробуйте ещё раз.');
@@ -60,12 +71,12 @@ export default function Request() {
             <label>Телефон<input type="tel" name="phone" autoComplete="tel" placeholder="+7 900 000 00 00" required maxLength={25} /></label>
         </div>
         <label>Что вас интересует?
-            <select name="interest" defaultValue="Планировки и цены">
-                <option>Планировки и цены</option><option>Условия покупки</option><option>Расположение и проект</option>
+            <select name="interest" value={topic} onChange={event => setTopic(event.target.value)}>
+                {Object.values(requestTopics).map(value => <option key={value}>{value}</option>)}
             </select>
         </label>
         <label className="honey" aria-hidden="true">Сайт<input name="website" tabIndex={-1} autoComplete="off" /></label>
-        <label className="consent"><input type="checkbox" name="consent" required /><span>Согласен на <a href={asset('/privacy/')}>обработку данных</a> для обратного звонка</span></label>
+        <label className="consent"><input type="checkbox" name="consent" required /><span>Согласен на <Link href="/privacy">обработку данных</Link> для обратного звонка</span></label>
         <button className="button form-submit" type="submit" disabled={state === 'sending'}>{state === 'sending' ? 'Отправляем…' : 'Заказать звонок'}<Arrow diagonal /></button>
         {!enabled && <p className="demo-note">Локальный предпросмотр формы</p>}
         <p className="form-status" aria-live="polite" data-state={state}>{message}</p>

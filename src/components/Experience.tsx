@@ -1,11 +1,13 @@
 'use client';
 
+import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { asset } from '@/lib/asset';
 import { gallery, shorePhotos } from '@/lib/content';
 import { Arrow } from './Brand';
 
 export function Motion() {
+    const path = usePathname();
     useEffect(() => {
         if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
         const observer = new IntersectionObserver(entries => {
@@ -24,7 +26,7 @@ export function Motion() {
             observer.disconnect();
             for (const node of nodes) node.classList.remove('will-reveal');
         };
-    }, []);
+    }, [path]);
     return null;
 }
 
@@ -33,13 +35,14 @@ export function Gallery() {
     const [slides, setSlides] = useState({ active: 0, previous: -1 });
     const pictures = useRef<(HTMLImageElement | null)[]>([]);
     const [expanded, setExpanded] = useState(false);
+    const [interacting, setInteracting] = useState(false);
     const [inView, setInView] = useState(false);
     const [motionAllowed, setMotionAllowed] = useState(false);
     const frame = useRef<HTMLButtonElement>(null);
     const dialog = useRef<HTMLDialogElement>(null);
     const start = useRef<number | null>(null);
     const current = gallery[index];
-    const rotating = inView && motionAllowed && !expanded;
+    const rotating = inView && motionAllowed && !expanded && !interacting;
 
     useEffect(() => {
         const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -83,7 +86,11 @@ export function Gallery() {
         setExpanded(true);
     }
 
-    return <div className="gallery" onKeyDown={event => {
+    return <div className="gallery" onPointerEnter={() => setInteracting(true)}
+        onPointerLeave={event => setInteracting(event.currentTarget.contains(document.activeElement))}
+        onFocus={() => setInteracting(true)}
+        onBlur={event => setInteracting(event.currentTarget.contains(event.relatedTarget as Node | null) || event.currentTarget.matches(':hover'))}
+        onKeyDown={event => {
         if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
             event.preventDefault();
             change(event.key === 'ArrowLeft' ? -1 : 1);
@@ -169,6 +176,31 @@ export function ShoreGallery() {
                 <div aria-live="polite"><strong>{photo.title}</strong><br/><a href={source} target="_blank" rel="noreferrer">{photo.author} · Wikimedia Commons</a> · <a href={`https://creativecommons.org/licenses/${photo.license}/`} target="_blank" rel="noreferrer">Лицензия</a></div>
                 <button type="button" className="circle" onClick={() => change(1)} aria-label="Следующее фото"><Arrow /></button>
             </div>
+        </dialog>
+    </>;
+}
+
+export function ImagePreview({ src, fullSrc = src, label, diagram = false }: {
+    src: string; fullSrc?: string; label: string; diagram?: boolean;
+}) {
+    const dialog = useRef<HTMLDialogElement>(null);
+    const [open, setOpen] = useState(false);
+
+    return <>
+        <button type="button" className={`image-preview${diagram ? ' diagram' : ''}`} aria-label={`Увеличить: ${label}`} onClick={() => {
+            dialog.current?.showModal();
+            setOpen(true);
+        }}>
+            <img src={asset(src)} alt={label} loading="lazy" decoding="async" />
+            <span className="expand"><Arrow diagonal /></span>
+        </button>
+        <dialog ref={dialog} className="media-dialog image-dialog" aria-label={label}
+            onClose={() => setOpen(false)} onClick={event => {
+                if (event.target === event.currentTarget) dialog.current?.close();
+            }}>
+            <button type="button" className="circle dialog-close" onClick={() => dialog.current?.close()} aria-label="Закрыть изображение">×</button>
+            {open && <img src={asset(fullSrc)} alt={label} />}
+            {diagram && <a className="text-link" href={asset(fullSrc)} target="_blank" rel="noreferrer">Открыть оригинал схемы <Arrow diagonal /></a>}
         </dialog>
     </>;
 }

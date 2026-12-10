@@ -16,7 +16,7 @@ export function guideMetadata(path: string, title: string, description: string, 
         title: { absolute: fullTitle },
         description,
         alternates: { canonical: url },
-        openGraph: { type: path === '/guide' ? 'website' : 'article', locale: 'ru_RU', siteName: SITE_NAME, title: fullTitle, description, url, images },
+        openGraph: { type: path.startsWith('/guide/') ? 'article' : 'website', locale: 'ru_RU', siteName: SITE_NAME, title: fullTitle, description, url, images },
         twitter: { card: 'summary_large_image', title: fullTitle, description, images },
     };
 }

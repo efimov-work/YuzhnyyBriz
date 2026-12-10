@@ -205,3 +205,9 @@
         bottom: 8px;
     }
 }
+
+.contents { display: grid; gap: 6px; max-width: 750px; margin-bottom: 26px; padding: 14px 18px; border: 1px solid var(--edge); border-radius: 5px 20px 5px 5px; }
+.contents ol { margin: 0; padding-left: 1.3em; }
+.contents a { text-decoration: underline; text-underline-offset: 3px; }
+.body section { scroll-margin-top: 16px; }
+.body p + p { margin-top: 10px; }

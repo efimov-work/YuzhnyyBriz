@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { asset } from '@/lib/asset';
 
 export function Emblem({ className }: { className?: string }) {
@@ -10,8 +11,8 @@ export function Arrow({ diagonal = false }: { diagonal?: boolean }) {
     </svg>;
 }
 
-export function Brand({ homeHref = '#top' }: { homeHref?: string }) {
-    return <a className="brand" href={homeHref} aria-label="Южный бриз, на главную">
+export function Brand() {
+    return <Link className="brand" href="/" aria-label="Южный бриз, на главную">
         <Emblem /><span>Южный<br/>бриз</span>
-    </a>;
+    </Link>;
 }

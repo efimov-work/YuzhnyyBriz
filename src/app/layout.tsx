@@ -2,8 +2,10 @@ import type { Metadata } from 'next';
 import localFont from 'next/font/local';
 import { asset } from '@/lib/asset';
 import { DESCRIPTION, NOINDEX, origin, shareImage, SITE_NAME, siteUrl, TITLE } from '@/lib/seo';
+import { SiteFooter, SiteHeader } from '@/components/SiteLayout';
 import './globals.css';
 import './responsive.css';
+import './site.css';
 
 const display = localFont({
     src: [{ path: '../fonts/Stapel-Light.ttf', weight: '300' }, { path: '../fonts/Stapel-Medium.ttf', weight: '500' }],
@@ -29,5 +31,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-    return <html lang="ru" className={`${display.variable} ${body.variable}`}><body>{children}</body></html>;
+    return <html lang="ru" className={`${display.variable} ${body.variable}`}><body><SiteHeader />{children}<SiteFooter /></body></html>;
 }
