@@ -1,46 +1,50 @@
 1:"$Sreact.fragment"
-2:"static/chunks/756-13a1b4a7621da5e4.js"
-3:"static/chunks/769-a2233d333b28b93a.js"
-4:"static/chunks/app/%5Bsection%5D/page-a331a4853444ac93.js"
-5:I[1153,["756","$2","769","$3","910","$4"],"Motion"]
-6:I[8500,["756","$2","769","$3","910","$4"],""]
-7:I[2585,["756","$2","769","$3","910","$4"],"default"]
-8:I[7121,[],""]
-9:I[4581,[],""]
-10:"$Sreact.view_transition"
-16:"ViewportBoundary"
-17:I[484,[],"$16"]
-18:"MetadataBoundary"
-19:I[484,[],"$18"]
-1a:"$Sreact.suspense"
-:HL["/YuzhnyyBriz/_next/static/css/4357a4965331e6cb.css","style"]
+2:"static/chunks/340-4a2c8401596bdbf9.js"
+3:"static/chunks/136-632134cd555986b5.js"
+4:"static/chunks/app/%5Bsection%5D/page-afa5d05a14cc249b.js"
+5:I[9466,["340","$2","136","$3","910","$4"],"Motion"]
+6:I[3532,["340","$2","136","$3","910","$4"],""]
+7:I[465,["340","$2","136","$3","910","$4"],"default"]
+8:I[5001,[],""]
+9:I[7149,[],""]
+a:"static/chunks/app/layout-85e800e32453304c.js"
+b:I[1678,["340","$2","136","$3","177","$a"],"default"]
+12:"$Sreact.view_transition"
+18:"ViewportBoundary"
+19:I[3708,[],"$18"]
+1a:"MetadataBoundary"
+1b:I[3708,[],"$1a"]
+1c:"$Sreact.suspense"
+:HL["/YuzhnyyBriz/_next/static/css/38b5408528435a4b.css","style"]
 :HL["/YuzhnyyBriz/mark.svg","image"]
-b:X
-e:X
-e:C
-f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$10",null,{"name":"page-content","share":"page-swap","enter":"page-swap","exit":"page-swap","default":"none","children":["$","main",null,{"id":"content","children":["$","section",null,{"className":"callback section","id":"callback","aria-labelledby":"callback-title","children":["$","div",null,{"className":"wrap callback-grid","children":[["$","div",null,{"children":[["$","nav",null,{"className":"breadcrumbs","aria-label":"Хлебные крошки","children":[["$","$L6",null,{"href":"/","children":"Главная"}],["$","span",null,{"aria-hidden":"true","children":"/"}],"Контакты"]}],["$","h1",null,{"id":"callback-title","className":"section-title","children":"Обратный звонок"}],["$","p",null,{"children":"Оставьте номер, чтобы уточнить наличие квартир, стоимость или возможность просмотра."}],["$","p",null,{"children":"Курпаты, Алупкинское шоссе"}],["$","div",null,{"className":"inline-actions","children":["$","$L6",null,{"className":"text-link","href":"/location","children":["Карта и маршрут ",["$","svg",null,{"width":"19","height":"19","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M6 18 18 6M7 6h11v11","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round"}]}]]}]}],"$L11"]}],"$L12","$L13"]}]}]}]}],null,"$L14"]}],"p":"$@15","v":null,"s":"$b"}}]]
-c:[["children",{"s":{"n":"section","t":"d","k":"contacts","s":["_not-found","_global-error","guide","manifest.webmanifest","privacy","robots.txt","site-map","sitemap.xml"]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/YuzhnyyBriz/_next/static/css/4357a4965331e6cb.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"__variable_a141a4 __variable_d2a550","children":["$","body",null,{"children":[[["$","$L5",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"К содержанию"}],["$","header",null,{"className":"header wrap","id":"top","children":[["$","$L6",null,{"className":"brand","href":"/","aria-label":"Южный бриз, на главную","children":[["$","img",null,{"src":"/YuzhnyyBriz/mark.svg","alt":"","width":"64","height":"64"}],["$","span",null,{"children":["Южный",["$","br",null,{}],"бриз"]}]]}],["$","$L7",null,{}],["$","$L6",null,{"className":"button header-cta","href":"/contacts#callback","children":["Заказать звонок ",["$","svg",null,{"width":"19","height":"19","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M6 18 18 6M7 6h11v11","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round"}]}]]}]]}]],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"footer wrap","children":[["$","$L6",null,{"className":"brand","href":"/","aria-label":"Южный бриз, на главную","children":[["$","img",null,{"src":"/YuzhnyyBriz/mark.svg","alt":"","width":"64","height":"64"}],["$","span",null,{"children":["Южный",["$","br",null,{}],"бриз"]}]]}],["$","p",null,{"children":["Курпаты, Алупкинское шоссе.",["$","br",null,{}],"Визуализации комплекса: UNK."]}],["$","div",null,{"children":[["$","$L6",null,{"href":"/site-map","children":"Карта сайта"}],["$","$L6",null,{"href":"/privacy","children":"Обработка данных"}],["$","a",null,{"href":"https://unkproject.com/projects/zhilye/yuzhnyy-briz-/","children":["Страница проекта у UNK ",["$","svg",null,{"width":"19","height":"19","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M6 18 18 6M7 6h11v11","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round"}]}]]}]]}]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Обратный звонок | Южный бриз"}],["$","meta","1",{"name":"description","content":"Заявка на звонок по планировкам, условиям покупки и расположению комплекса."}],["$","link","2",{"rel":"manifest","href":"/YuzhnyyBriz/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://efimov-work.github.io/YuzhnyyBriz/contacts/"}],["$","meta","5",{"property":"og:title","content":"Обратный звонок | Южный бриз"}],["$","meta","6",{"property":"og:description","content":"Заявка на звонок по планировкам, условиям покупки и расположению комплекса."}],["$","meta","7",{"property":"og:url","content":"https://efimov-work.github.io/YuzhnyyBriz/contacts/"}],["$","meta","8",{"property":"og:site_name","content":"Южный бриз"}],["$","meta","9",{"property":"og:locale","content":"ru_RU"}],["$","meta","10",{"property":"og:image","content":"https://efimov-work.github.io/YuzhnyyBriz/assets/images/share.jpg"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],"$L1b","$L1c","$L1d","$L1e","$L1f"]}]}],null]}],"$L20"]}],"p":"$@21","v":null,"s":"$b"}},"a":"$@22","u":"$@23","b":"k_nGgaVIXrWQ1W7-SaqTn"}
-24:I[3973,["756","$2","769","$3","910","$4"],"default"]
-26:I[484,[],"OutletBoundary"]
-28:I[6869,[],"IconMark"]
-11:["$","img",null,{"className":"callback-emblem","src":"/YuzhnyyBriz/mark.svg","alt":"","width":"64","height":"64"}]
-12:["$","$1a",null,{"fallback":["$","p",null,{"role":"status","children":"Загружается форма…"}],"children":["$","$L24",null,{}]}]
-25:[["$","style",null,{"children":".request-form{display:none}"}],"Для заполнения формы включите JavaScript."]
-13:["$","noscript",null,{"children":"$25"}]
-14:["$","$L26",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
-1b:["$","meta","13",{"name":"twitter:title","content":"Обратный звонок | Южный бриз"}]
-1c:["$","meta","14",{"name":"twitter:description","content":"Заявка на звонок по планировкам, условиям покупки и расположению комплекса."}]
-1d:["$","meta","15",{"name":"twitter:image","content":"https://efimov-work.github.io/YuzhnyyBriz/assets/images/share.jpg"}]
-1e:["$","link","16",{"rel":"icon","href":"/YuzhnyyBriz/mark.svg"}]
-1f:["$","$L28","17",{}]
-20:["$","meta",null,{"name":"next-size-adjust","content":""}]
-b:300
-27:null
-23:true
-b:C
-22:0
-d:"$undefined"
-a:"$undefined"
-21:"$undefined"
-15:"$undefined"
+d:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$12",null,{"name":"page-content","share":"page-swap","enter":"page-swap","exit":"page-swap","default":"none","children":["$","main",null,{"id":"content","children":["$","section",null,{"className":"callback section","id":"callback","aria-labelledby":"callback-title","children":["$","div",null,{"className":"wrap callback-grid","children":[["$","div",null,{"children":[["$","nav",null,{"className":"breadcrumbs","aria-label":"Хлебные крошки","children":[["$","$L6",null,{"href":"/","children":"Главная"}],["$","span",null,{"aria-hidden":"true","children":"/"}],"Контакты"]}],["$","h1",null,{"id":"callback-title","className":"section-title","children":"Обратный звонок"}],["$","p",null,{"children":"Оставьте номер, чтобы уточнить наличие квартир, стоимость или возможность просмотра."}],["$","p",null,{"children":"Курпаты, Алупкинское шоссе"}],["$","div",null,{"className":"inline-actions","children":["$","$L6",null,{"className":"text-link","href":"/location","children":["Карта и маршрут ","$L13"]}]}]]}],"$L14","$L15"]}]}]}]}],null,"$L16"]}],"p":"$@17","v":null,"s":"$d"}}]]
+e:[["children",{"s":{"n":"section","t":"d","k":"contacts","s":["_not-found","_global-error","apple-icon.png","favicon.ico","guide","icon.svg","manifest.webmanifest","privacy","robots.txt","site-map","sitemap.xml"]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/YuzhnyyBriz/_next/static/css/38b5408528435a4b.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"__variable_a2c510 __variable_9ffbc8","children":["$","body",null,{"children":[[["$","$L5",null,{}],["$","a",null,{"className":"skip","href":"#content","children":"К содержанию"}],["$","header",null,{"className":"header","id":"top","children":["$","div",null,{"className":"header-inner wrap","children":[["$","$L6",null,{"className":"brand","href":"/","aria-label":"Южный бриз — на главную","children":[["$","img",null,{"src":"/YuzhnyyBriz/mark.svg","alt":"","width":"38","height":"38"}],["$","span",null,{"children":"Южный бриз"}]]}],["$","$L7",null,{}],["$","$L6",null,{"className":"button header-cta","href":"/contacts#callback","children":["Подобрать ",["$","svg",null,{"width":"18","height":"18","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M6 18 18 6M7 6h11v11","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","strokeLinejoin":"round"}]}]]}]]}]}]],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"footer","children":["$","div",null,{"className":"footer-inner wrap","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L6",null,{"className":"brand","href":"/","aria-label":"Южный бриз — на главную","children":[["$","img",null,{"src":"/YuzhnyyBriz/mark.svg","alt":"","width":"38","height":"38"}],["$","span",null,{"children":"Южный бриз"}]]}],["$","p",null,{"children":"Курпаты, Алупкинское шоссе. Визуализации: UNK."}]]}],["$","nav",null,{"className":"footer-nav","aria-label":"Дополнительные ссылки","children":[["$","$L6",null,{"href":"/site-map","children":"Карта сайта"}],["$","$L6",null,{"href":"/privacy","children":"Обработка данных"}],["$","a",null,{"href":"https://unkproject.com/projects/zhilye/yuzhnyy-briz-/","children":["Концепция UNK ",["$","svg",null,{"width":"18","height":"18","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M6 18 18 6M7 6h11v11","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","strokeLinejoin":"round"}]}]]}]]}]]}]}],["$","$Lb",null,{}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0F1915"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Обратный звонок | Южный бриз"}],["$","meta","1",{"name":"description","content":"Заявка на звонок по планировкам, условиям покупки и расположению комплекса."}],["$","link","2",{"rel":"manifest","href":"/YuzhnyyBriz/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://efimov-work.github.io/YuzhnyyBriz/contacts/"}],["$","meta","5",{"property":"og:title","content":"Обратный звонок | Южный бриз"}],["$","meta","6",{"property":"og:description","content":"Заявка на звонок по планировкам, условиям покупки и расположению комплекса."}],["$","meta","7",{"property":"og:url","content":"https://efimov-work.github.io/YuzhnyyBriz/contacts/"}],["$","meta","8",{"property":"og:site_name","content":"Южный бриз"}],["$","meta","9",{"property":"og:locale","content":"ru_RU"}],["$","meta","10",{"property":"og:image","content":"https://efimov-work.github.io/YuzhnyyBriz/assets/images/share.jpg"}],"$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23"]}]}],null]}],"$L24"]}],"p":"$@25","v":null,"s":"$d"}},"a":"$@26","u":"$@27","b":"-cl4xM4vXj9l9-9rqg3_q"}
+28:I[749,["340","$2","136","$3","910","$4"],"default"]
+2a:I[3708,[],"OutletBoundary"]
+2c:I[7485,[],"IconMark"]
+13:["$","svg",null,{"width":"18","height":"18","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M6 18 18 6M7 6h11v11","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","strokeLinejoin":"round"}]}]
+14:["$","$1c",null,{"fallback":["$","p",null,{"role":"status","children":"Загружается форма…"}],"children":["$","$L28",null,{}]}]
+29:[["$","style",null,{"children":".request-form{display:none}"}],"Для заполнения формы включите JavaScript."]
+15:["$","noscript",null,{"children":"$29"}]
+16:["$","$L2a",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
+1d:["$","meta","11",{"property":"og:type","content":"website"}]
+1e:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","13",{"name":"twitter:title","content":"Обратный звонок | Южный бриз"}]
+20:["$","meta","14",{"name":"twitter:description","content":"Заявка на звонок по планировкам, условиям покупки и расположению комплекса."}]
+21:["$","meta","15",{"name":"twitter:image","content":"https://efimov-work.github.io/YuzhnyyBriz/assets/images/share.jpg"}]
+22:["$","link","16",{"rel":"icon","href":"/YuzhnyyBriz/mark.svg"}]
+23:["$","$L2c","17",{}]
+24:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+2b:null
+27:true
+d:C
+26:0
+f:"$undefined"
+c:"$undefined"
+25:"$undefined"
+17:"$undefined"
