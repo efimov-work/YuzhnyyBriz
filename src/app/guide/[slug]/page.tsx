@@ -64,7 +64,7 @@ export default async function Article({ params }: Props) {
                 <p>{article.description}</p>
             </header>
             {article.sections.length > 2 && <nav className={styles.contents} aria-label="Содержание статьи">
-                <strong>В статье</strong>
+                <strong>В статье</strong>
                 <ol>{article.sections.map(({ title }, index) => <li key={title}><a href={`#part-${index + 1}`}>{title}</a></li>)}</ol>
             </nav>}
             {article.image && <figure className={styles.figure}>
@@ -95,7 +95,7 @@ export default async function Article({ params }: Props) {
                     return <li key={related}><Link href={articlePath(related)}>{next.title} <Arrow diagonal /></Link></li>;
                 })}</ul>
                 <Link className="button" href={requestHref(slug === 'kak-osmotret-kvartiru' ? 'viewing' : 'apartments')}>
-                    {slug === 'kak-osmotret-kvartiru' ? 'Уточнить возможность просмотра' : 'Запросить планировки и цены'} <Arrow diagonal />
+                    {slug === 'kak-osmotret-kvartiru' ? 'Уточнить возможность просмотра' : 'Запросить планировки и цены'} <Arrow diagonal />
                 </Link>
             </aside>
         </article>

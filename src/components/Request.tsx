@@ -30,13 +30,13 @@ export default function Request() {
         const name = String(values.get('name') || '').trim();
         if (!name || !/^\+?[\d\s().-]{10,25}$/.test(phone) || !/^\d{10,15}$/.test(phone.replace(/\D/g, ''))) {
             setState('error');
-            setMessage('Укажите имя и телефон из 10–15 цифр.');
+            setMessage('Укажите имя и телефон из 10–15 цифр.');
             form.querySelector<HTMLInputElement>(name ? 'input[name="phone"]' : 'input[name="name"]')?.focus();
             return;
         }
         if (!enabled) {
             setState('demo');
-            setMessage('Форма заполнена. В предпросмотре данные не отправляются.');
+            setMessage('Форма заполнена. В предпросмотре данные не отправляются.');
             return;
         }
         setState('sending');
@@ -56,12 +56,12 @@ export default function Request() {
             const result = await response.json();
             if (!response.ok || result.ok !== true) throw new Error('Request failed');
             setState('sent');
-            setMessage('Заявка принята. С вами свяжутся по указанному номеру.');
+            setMessage('Заявка принята. С вами свяжутся по указанному номеру.');
             form.reset();
             setTopic(selectedTopic);
         } catch {
             setState('error');
-            setMessage('Заявка не отправилась. Попробуйте ещё раз.');
+            setMessage('Заявка не отправилась. Попробуйте ещё раз.');
         }
     }
 
@@ -70,13 +70,9 @@ export default function Request() {
             <label>Ваше имя<input name="name" autoComplete="name" placeholder="Имя" required maxLength={80} /></label>
             <label>Телефон<input type="tel" name="phone" autoComplete="tel" placeholder="+7 900 000 00 00" required maxLength={25} /></label>
         </div>
-        <label>Что вас интересует?
-            <select name="interest" value={topic} onChange={event => setTopic(event.target.value)}>
-                {Object.values(requestTopics).map(value => <option key={value}>{value}</option>)}
-            </select>
-        </label>
+        <input type="hidden" name="interest" value={topic} />
         <label className="honey" aria-hidden="true">Сайт<input name="website" tabIndex={-1} autoComplete="off" /></label>
-        <label className="consent"><input type="checkbox" name="consent" required /><span>Согласен на <Link href="/privacy">обработку данных</Link> для обратного звонка</span></label>
+        <label className="consent"><input type="checkbox" name="consent" required /><span>Согласен на <Link href="/privacy">обработку данных</Link> для обратного звонка</span></label>
         <button className="button form-submit" type="submit" disabled={state === 'sending'}>{state === 'sending' ? 'Отправляем…' : 'Заказать звонок'}<Arrow diagonal /></button>
         {!enabled && <p className="demo-note">Локальный предпросмотр формы</p>}
         <p className="form-status" aria-live="polite" data-state={state}>{message}</p>

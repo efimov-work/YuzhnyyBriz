@@ -1,124 +1,199 @@
 .intro {
     display: grid;
-    gap: 20px;
-    padding-block: clamp(42px, 8vw, 106px) clamp(30px, 5vw, 64px);
+    gap: 16px;
+    padding-block: clamp(32px, 5vw, 64px) clamp(24px, 3.5vw, 44px);
 }
 
 .intro h1 {
-    max-width: 18ch;
-    font-size: clamp(2.55rem, 7.35vw, 7rem);
-    line-height: .99;
-    letter-spacing: -.062em;
-    overflow-wrap: anywhere;
+    max-width: 24ch;
+    font-size: clamp(1.85rem, 3.6vw, 3.1rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    color: var(--text);
 }
 
 .intro p {
-    max-width: 44ch;
+    max-width: 56ch;
     color: var(--muted);
-    font-size: clamp(1.02rem, 2vw, 1.4rem);
+    font-size: clamp(1rem, 1.35vw, 1.15rem);
+}
+
+.controls {
+    display: grid;
+    gap: 16px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+}
+
+.searchRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px 24px;
+}
+
+.searchLabel {
+    display: grid;
+    gap: 6px;
+    flex: 1 1 320px;
+    max-width: 520px;
+    font-size: 0.88rem;
+    color: var(--muted);
+}
+
+.searchLabel input {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: 3px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 180ms ease;
+}
+
+.searchLabel input:focus {
+    border-color: var(--accent);
+}
+
+.count {
+    font-size: 0.92rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    padding-bottom: 10px;
 }
 
 .topics {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    padding-bottom: 28px;
-    border-bottom: 1px solid var(--edge);
 }
 
-.topics a {
-    padding: 8px 14px 6px;
-    border: 1px solid var(--edge);
-    border-radius: 999px;
+.topics a, .topics button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid var(--line-strong);
+    border-radius: 3px;
+    background: transparent;
+    color: var(--text);
+    font-size: 0.9rem;
+    transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
 }
 
-.topics a:hover, .topics a:focus-visible {
-    background: var(--lime);
+.topics a:hover, .topics button:hover, .topics button[aria-pressed='true'] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #0B1611;
+    font-weight: 500;
+}
+
+.empty {
+    margin-block: 36px 72px;
+    padding: 28px;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    display: grid;
+    justify-items: start;
+    gap: 16px;
 }
 
 .group {
-    margin-block: clamp(46px, 7vw, 98px);
-    scroll-margin-top: 18px;
+    margin-block: clamp(36px, 5vw, 68px);
+    scroll-margin-top: 84px;
 }
 
 .group h2, .next h2 {
-    font-size: clamp(2.1rem, 4.5vw, 4.2rem);
+    font-size: clamp(1.35rem, 2.2vw, 1.9rem);
 }
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 295px), 1fr));
-    gap: 13px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+    gap: 16px;
     padding: 0;
-    margin: 24px 0 0;
+    margin: 22px 0 0;
     list-style: none;
 }
 
 .card {
     height: 100%;
-    min-height: 180px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    border: 1px solid var(--edge);
-    border-radius: 5px 27px 5px 5px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--surface);
     overflow: hidden;
-    transition: background .2s;
+    transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
 }
 
 .card:hover, .card:focus-visible {
-    background: #e8eddd;
+    background: var(--surface-alt);
+    border-color: var(--accent);
+    transform: translateY(-2px);
 }
 
 .card img {
-    aspect-ratio: 1.85;
-    object-fit: contain;
-    background: #fff;
-    border-bottom: 1px solid var(--edge);
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: var(--surface-alt);
+    border-bottom: 1px solid var(--line);
+}
+
+.card img.diagramThumb {
+    object-fit: cover;
+    background: var(--diagram-bg);
+    padding: 0;
 }
 
 .card > div {
     display: grid;
     flex: 1;
     grid-template-rows: auto 1fr auto;
-    gap: 12px;
-    padding: 20px;
+    gap: 10px;
+    padding: 18px 20px 20px;
 }
 
 .card h3 {
-    font-size: clamp(1.38rem, 2.4vw, 1.92rem);
-    overflow-wrap: anywhere;
+    font-size: clamp(1.02rem, 1.35vw, 1.2rem);
+    line-height: 1.26;
+    font-weight: 500;
+    color: var(--text);
 }
 
 .card p, .figure figcaption {
     color: var(--muted);
+    font-size: 0.93rem;
 }
 
 .card svg {
     justify-self: end;
+    color: var(--accent);
 }
 
 .figure {
-    max-width: 1160px;
-    margin-bottom: clamp(24px, 4vw, 56px);
+    max-width: 1120px;
+    margin-bottom: clamp(24px, 4vw, 48px);
 }
 
 .figure > a {
     display: block;
     position: relative;
-    border: 1px solid var(--edge);
-    border-radius: 6px 36px 6px 6px;
-    background: #fff;
+    border: 1px solid var(--line-strong);
+    border-radius: 6px;
+    background: var(--diagram-bg);
     overflow: hidden;
 }
 
-.figure > a:hover :global(.expand) {
-    background: var(--lime);
-}
-
 .figure img {
-    aspect-ratio: 1.414;
+    aspect-ratio: 3 / 2;
     object-fit: contain;
+    padding: 0;
 }
 
 .figure figcaption {
@@ -130,23 +205,29 @@
 }
 
 .body {
-    max-width: 750px;
-    padding: 0 0 clamp(36px, 7vw, 82px);
+    max-width: 740px;
+    padding: 0 0 clamp(36px, 5vw, 68px);
 }
 
 .body section {
     margin-bottom: 32px;
+    scroll-margin-top: 84px;
 }
 
 .body h2 {
-    font-size: clamp(1.65rem, 3.4vw, 2.85rem);
-    line-height: 1.12;
+    font-size: clamp(1.25rem, 1.9vw, 1.65rem);
+    line-height: 1.2;
     margin-bottom: 12px;
+}
+
+.body p + p {
+    margin-top: 12px;
 }
 
 .body ul {
     padding-left: 1.4em;
-    margin-bottom: 0;
+    margin: 12px 0 0;
+    color: var(--muted);
 }
 
 .body li + li {
@@ -154,26 +235,27 @@
 }
 
 .sources {
-    border-top: 1px solid var(--edge);
-    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
 }
 
 .sources ul, .next ul {
     padding: 0;
-    margin: 12px 0 0;
+    margin: 14px 0 0;
     list-style: none;
 }
 
 .next {
-    padding: clamp(24px, 4.5vw, 56px);
-    margin-bottom: clamp(36px, 7vw, 90px);
-    background: #e8eddd;
-    border-radius: 6px 48px 6px 6px;
+    padding: clamp(24px, 4vw, 44px);
+    margin-bottom: clamp(40px, 6vw, 80px);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
 }
 
 .next ul {
     display: grid;
-    gap: 8px;
+    gap: 10px;
     margin-bottom: 24px;
 }
 
@@ -181,33 +263,42 @@
     display: inline-flex;
     align-items: center;
     gap: 10px;
+    min-height: 44px;
     padding-bottom: 3px;
-    border-bottom: 1px solid currentColor;
+    border-bottom: 1px solid rgba(107, 184, 131, 0.45);
 }
 
-.next svg {
-    flex: none;
+.next li a:hover {
+    color: var(--accent);
+    border-color: var(--accent);
 }
 
-.footer {
-    border-top: 1px solid var(--edge);
+.contents {
+    display: grid;
+    gap: 8px;
+    max-width: 740px;
+    margin-bottom: 28px;
+    padding: 18px 22px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--surface);
 }
 
-@media (max-width: 550px) {
-    .intro { gap: 13px; }
-    .group h2, .next h2 { overflow-wrap: anywhere; }
-    .figure > a { border-radius: 4px 18px 4px 4px; }
-
-    .figure :global(.expand) {
-        width: 33px;
-        height: 33px;
-        right: 8px;
-        bottom: 8px;
-    }
+.contents ol {
+    margin: 0;
+    padding-left: 1.3em;
+    color: var(--muted);
 }
 
-.contents { display: grid; gap: 6px; max-width: 750px; margin-bottom: 26px; padding: 14px 18px; border: 1px solid var(--edge); border-radius: 5px 20px 5px 5px; }
-.contents ol { margin: 0; padding-left: 1.3em; }
-.contents a { text-decoration: underline; text-underline-offset: 3px; }
-.body section { scroll-margin-top: 16px; }
-.body p + p { margin-top: 10px; }
+.contents li + li {
+    margin-top: 6px;
+}
+
+.contents a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.contents a:hover {
+    color: var(--accent);
+}

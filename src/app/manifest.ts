@@ -11,8 +11,11 @@ export default function manifest(): MetadataRoute.Manifest {
         description: DESCRIPTION,
         start_url: asset('/'),
         display: 'standalone',
-        background_color: '#f7f4eb',
-        theme_color: '#18382e',
-        icons: [{ src: asset('/mark.svg'), sizes: 'any', type: 'image/svg+xml' }]
+        background_color: '#0F1915',
+        theme_color: '#0F1915',
+        icons: [
+            { src: asset('/mark.svg'), sizes: 'any', type: 'image/svg+xml' },
+            { src: asset('/icon-192.png'), sizes: '192x192', type: 'image/png' },
+        ]
     };
 }

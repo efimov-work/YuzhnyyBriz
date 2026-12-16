@@ -5,7 +5,7 @@ import { articlePath, groups } from '@/lib/guide';
 import { guideMetadata } from '@/lib/guide/seo';
 import { navigation } from '@/lib/routes';
 
-export const metadata = guideMetadata('/site-map', 'Карта сайта', 'Разделы сайта жилого комплекса «Южный бриз» и все статьи гида покупателя.');
+export const metadata = guideMetadata('/site-map', 'Карта сайта', 'Разделы сайта жилого комплекса «Южный бриз» и все статьи гида покупателя.');
 
 export default function SiteMap() {
     return <Main className="wrap">

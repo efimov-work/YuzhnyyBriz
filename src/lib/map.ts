@@ -17,7 +17,7 @@ export const MAP_PLACES = [
     { id: 'project', name: 'Южный бриз', detail: 'Алупкинское шоссе, ориентир', latitude: 44.4473, longitude: 34.1351 },
     { id: 'druzhba', name: 'Пансионат «Дружба»', detail: 'Курпаты', latitude: 44.445482, longitude: 34.133665 },
     { id: 'swallow', name: 'Ласточкино гнездо', detail: 'Мыс Ай-Тодор', latitude: 44.430639, longitude: 34.128625 },
-    { id: 'palace', name: 'Ливадийский дворец', detail: 'Дворец и парк', latitude: 44.467792, longitude: 34.143611 },
+    { id: 'palace', name: 'Ливадийский дворец', detail: 'Дворец и парк', latitude: 44.467792, longitude: 34.143611 },
     { id: 'yalta', name: 'Набережная Ялты', detail: 'Центр города', latitude: 44.4941432, longitude: 34.1658018 }
 ];
 

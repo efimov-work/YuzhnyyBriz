@@ -5,9 +5,9 @@ import { purchase } from './purchase';
 import { use } from './use';
 
 export const groups = [
-    { id: 'pokupka', title: 'Покупка и документы', articles: purchase },
-    { id: 'planirovki', title: 'Планировки и виды', articles: layouts },
-    { id: 'proekt', title: 'Архитектура и территория', articles: architecture },
+    { id: 'pokupka', title: 'Покупка и документы', articles: purchase },
+    { id: 'planirovki', title: 'Планировки и виды', articles: layouts },
+    { id: 'proekt', title: 'Архитектура и территория', articles: architecture },
     { id: 'mesto', title: 'Расположение', articles: location },
     { id: 'zhizn', title: 'Квартира после покупки', articles: use },
 ];

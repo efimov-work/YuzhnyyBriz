@@ -10,23 +10,29 @@ import SiteNavigation from './SiteNavigation';
 export function SiteHeader() {
     return <>
         <Motion />
-        <a className="skip" href="#content">К содержанию</a>
-        <header className="header wrap" id="top">
-            <Brand />
-            <SiteNavigation />
-            <Link className="button header-cta" href="/contacts#callback">Заказать звонок <Arrow diagonal /></Link>
+        <a className="skip" href="#content">К содержанию</a>
+        <header className="header" id="top">
+            <div className="header-inner wrap">
+                <Brand />
+                <SiteNavigation />
+                <Link className="button header-cta" href="/contacts#callback">Подобрать <Arrow diagonal /></Link>
+            </div>
         </header>
     </>;
 }
 
 export function SiteFooter() {
-    return <footer className="footer wrap">
-        <Brand />
-        <p>Курпаты, Алупкинское шоссе.<br />Визуализации комплекса: UNK.</p>
-        <div>
-            <Link href="/site-map">Карта сайта</Link>
-            <Link href="/privacy">Обработка данных</Link>
-            <a href={projectSource}>Страница проекта у UNK <Arrow diagonal /></a>
+    return <footer className="footer">
+        <div className="footer-inner wrap">
+            <div className="footer-brand">
+                <Brand />
+                <p>Курпаты, Алупкинское шоссе. Визуализации: UNK.</p>
+            </div>
+            <nav className="footer-nav" aria-label="Дополнительные ссылки">
+                <Link href="/site-map">Карта сайта</Link>
+                <Link href="/privacy">Обработка данных</Link>
+                <a href={projectSource}>Концепция UNK <Arrow diagonal /></a>
+            </nav>
         </div>
     </footer>;
 }
